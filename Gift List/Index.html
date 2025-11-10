@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <link rel="stylesheet" href="Gift-List.css">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;700&display=swap" rel="stylesheet">
+        <script src="Gift-List.js"></script>
+        <title>Remy's Gift List</title>
+    </head>
+    <body>
+        <nav class="navigation-bar">
+            <ul class="navigation-bar-list">
+                <li class="navigation-bar-item">
+                    <a href="#home" onclick="navigateToPage('home'); return false;" class="logo">
+                        <div class="logo-icon">
+                            <div class="logo-circle">
+                                <div class="logo-inner">
+                                    <span class="logo-r">R</span>
+                                </div>
+                            </div>
+                        </div>       
+                    </a>
+                </li>
+                <li class="navigation-bar-item">
+                    <a href="#birthday" onclick="navigateToPage('birthday'); return false;">
+                        <span class="navigation-bar-item-text">Birthday</span>
+                    </a>
+                </li>
+                <li class="navigation-bar-item">
+                    <a href="#hanukkah" onclick="navigateToPage('hanukkah'); return false;">
+                        <span class="navigation-bar-item-text">Hanukkah</span>
+                    </a>
+                </li>
+                <li class="navigation-bar-item">
+                    <a href="#other" onclick="navigateToPage('other'); return false;">
+                        <span class="navigation-bar-item-text">Other</span>
+                    </a>
+                </li>
+            </ul>
+        </nav>
+        <div id="main-content">
+            <section class="Introduction">
+                <div class="Introduction-content">
+                    <h1>Remy's Gift List</h1>
+                    <p>This is a list of gifts that Remy would like to receive for his birthday, Hanukkah, and other special occasions.</p>
+                </div>
+            </section>
+            <section class="Quick-links">
+                <div class="Quick-links-content">
+                    <h1>Quick Links</h1>
+                    <a href="#birthday" onclick="navigateToPage('birthday'); return false;" class="quick-links-card">
+                        <h3>Birthday</h3>
+                        <p>This is a list of gifts that Remy would like to receive for his birthday.</p>
+                    </a>
+                    <a href="#hanukkah" onclick="navigateToPage('hanukkah'); return false;" class="quick-links-card">
+                        <h3>Hanukkah</h3>
+                        <p>This is a list of gifts that Remy would like to receive for Hanukkah.</p>
+                    </a>
+                    <a href="#other" onclick="navigateToPage('other'); return false;" class="quick-links-card">
+                        <h3>Other</h3>
+                        <p>This is a list of gifts that Remy would like to receive for other special occasions.</p>
+                    </a>
+                </div>
+            </section>
+        </div>
+    </body>
